@@ -1,0 +1,49 @@
+# Object files
+*.o
+*.a
+*.so
+*.so.*
+*.out
+
+# Build directories
+build/
+cmake-build-*/
+
+# Generated executables
+/bench/WebBench-master/webbench
+/example/a
+/example/b
+/example/test
+/test/client
+/test/client1
+/test/client2
+/test/client3
+/test/server
+
+# Third-party archives
+/bench/WebBench-master.zip
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated test binaries
+/source/Http/test
+/source/test
+
+# Generated test binaries
+/source/Http/test
+/source/test
